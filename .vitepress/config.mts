@@ -13,12 +13,6 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/lesson-quant-trading/logo_icon.jpeg' }],
   ],
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
-    ],
-
     sidebar: [
       {
         text: 'Examples',
